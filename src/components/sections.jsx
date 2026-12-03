@@ -155,6 +155,9 @@ export function SiteFooter() {
       <div><span>Proof + guidance</span><a href="/projects">Completed work</a><a href="/reviews">Customer reviews</a><a href="/pressure-washing-tips">Tips &amp; articles</a><a href="/exterior-care-checklist">Free homeowner checklist</a></div>
       <div><span>Company</span><a href="/about-us">About AquaBlast</a><a href="/faq">FAQ</a><a href="/contact-us">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/sitemap">Sitemap</a><a href="/rss">RSS</a><a href="#top">Back to top ↑</a></div>
     </nav>
+    <div className="site-footer-credit" style={{ padding: '1rem 0', color: 'inherit' }}>
+      <tcs-badge size="18px"></tcs-badge>
+    </div>
   </footer>
 }
 
