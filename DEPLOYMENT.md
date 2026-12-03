@@ -2,11 +2,9 @@
 
 ## Current
 
-Local development → this dedicated AquaBlast repository → eventual temporary staging deployment → `https://adamthomasjanes.com/aquablast/`.
+Netlify builds the main branch of this repository and publishes the contents of `dist` at [https://tcs-aquablast-preview.netlify.app/](https://tcs-aquablast-preview.netlify.app/).
 
-The existing staging URL currently builds AquaBlast from the larger Adam Thomas Janes portfolio repository. It has **not** been reconnected to this repository, because the existing preview also contains private presenter/proposal routes intentionally excluded here. The current preview must remain available and non-indexable while that deployment split is resolved. Pushing this repository alone does not yet update the preview.
-
-The Vite build base is `/aquablast/`, and `src/data/seoEnvironment.js` is locked to `staging`. The HTML entries contain `noindex`, and `public/robots.txt` contains `Disallow: /`. Verify all of these after any deployment change.
+Vite serves the preview from the domain root. The staging SEO setting, robots.txt, HTML metadata, and Netlify headers discourage indexing.
 
 ## Future production
 
